@@ -1,0 +1,5 @@
+{
+  "name": "JobScout AI",
+  "description": "An intelligent job and company research assistant powered by Gemini. Get detailed company profiles, job role breakdowns, salary insights, and interview preparation materials using real-time search data.",
+  "requestFramePermissions": []
+}
